@@ -51,7 +51,7 @@ You can also use the mouse, two fingers on a trackpad, or the buttons. The menu 
 
 You need macOS 14 or newer. Sweep was tested on macOS 27 with Apple silicon. It is also built for older versions and for Intel, but not tested there.
 
-1. Download `Sweep-0.1.0.dmg` from the [latest release](https://github.com/MurmKurk/sweep/releases/latest) and open it.
+1. Download the disk image from the [latest release](https://github.com/MurmKurk/sweep/releases/latest) and open it.
 2. Drag Sweep to Applications and open it from there.
 3. macOS blocks it the first time, because Apple has not notarized it. Open System Settings, click Privacy & Security, scroll down and click Open Anyway.
 
