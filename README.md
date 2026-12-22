@@ -6,7 +6,7 @@ Clean up the photo library on your Mac. Swipe left to delete, right to keep. The
 
 ![Sweep: photos and videos are swiped left into the bin, or right to keep them](docs/sweep.webp)
 
-[The same film with sound](docs/sweep.mp4)
+[Download the film with sound](docs/sweep.mp4?raw=true) (11 MB)
 
 ## How it works
 
